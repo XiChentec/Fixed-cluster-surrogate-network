@@ -2,7 +2,7 @@
 
 **English** | [中文](README.md)
 
-**Particle displacement and foot-contact force prediction for liquid–rigid interaction**
+**Particle displacement and foot-contact force prediction for machine-terrain interaction**
 
 Fixed-cluster surrogate network for dense particle–rigid interaction: given the current state of 20,000  particles and the 1–5 s motion sequence of a quadruped leg (or an excavator bucket), the network directly regresses the particle displacement field — decomposed into centroid-relative velocity — together with the six-dimensional contact force/torque on the four feet (single-foot and four-foot output heads).
 
