@@ -1,10 +1,10 @@
-# Mean-Fluctuating Decomposition Network
+# Fixed-cluster surrogate network
 
 **English** | [中文](README.md)
 
 **Particle displacement and foot-contact force prediction for liquid–rigid interaction**
 
-A point-cloud graph neural network surrogate for dense particle–rigid interaction: given the current state of 20,000  particles and the 1–5 s motion sequence of a quadruped leg (or an excavator bucket), the network directly regresses the particle displacement field — decomposed into a mean flow plus a structural residual — together with the six-dimensional contact force/torque on the four feet (single-foot and four-foot output heads).
+Fixed-cluster surrogate network for dense particle–rigid interaction: given the current state of 20,000  particles and the 1–5 s motion sequence of a quadruped leg (or an excavator bucket), the network directly regresses the particle displacement field — decomposed into centroid-relative velocity — together with the six-dimensional contact force/torque on the four feet (single-foot and four-foot output heads).
 
 > Each particle sample is organized as 400 clusters × 50 neighbors (20,000 = 400 × 50). The rigid geometry is resampled to 110 points, and 729 virtual boundary points are added as environmental constraints.
 
